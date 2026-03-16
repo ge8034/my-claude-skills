@@ -1,0 +1,52 @@
+# Claude Settings
+settings.json
+
+# MCP Configs
+mcp-config.local.json
+
+# Local Environment
+local.json
+
+# Node Modules
+node_modules/
+
+# Cache
+.cache/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# Backup
+backup/
+*.bak
+*.backup
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+
+# History
+history.jsonl
+
+# Test Results
+test-results/
+playwright-report/
