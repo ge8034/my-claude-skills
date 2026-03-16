@@ -23,6 +23,9 @@
 - ✅ **快速切换** - 一键切换不同环境配置
 - ✅ **备份恢复** - 定期备份配置，随时恢复
 - ✅ **自动化脚本** - 提供 PowerShell 脚本简化操作
+- ✅ **Agent 支持** - 预置调试专家和代码审查员 Agent
+- ✅ **自定义技能** - 包含 UI/UX 设计系统等自定义技能
+- ✅ **插件管理** - 集中管理所有插件配置
 
 ---
 
@@ -49,13 +52,20 @@ D:\Claude-Skills/
 │   │   ├── code-reviewer/
 │   │   ├── frontend-code-review/
 │   │   ├── fix/
+│   │   ├── explain-code/
+│   │   ├── find-skills/
 │   │   ├── simplify/
 │   │   ├── update-docs/
 │   │   ├── pr-creator/
 │   │   ├── fullstack-developer/
 │   │   ├── frontend-design/
 │   │   ├── webapp-testing/
-│   │   └── ...
+│   │   ├── cache-components/
+│   │   ├── codebase-visualizer/
+│   │   └── ui-ux-pro-max/       # 自定义 UI/UX 技能
+│   ├── agents/                  # 自定义 Agent
+│   │   ├── debugger-expert.md
+│   │   └── 代码审查员.md
 │   └── hooks/                   # 自定义 Hooks
 │
 ├── templates/                   # 配置模板
@@ -209,6 +219,43 @@ cd my-claude-skills
 - 所有功能开启
 
 详细说明请查看 [环境配置](environments/) 目录。
+
+---
+
+## 🎯 已安装的技能
+
+### Claude Code 技能
+
+| 技能 | 用途 | 触发方式 |
+|------|------|----------|
+| code-reviewer | 审查代码 | 自动触发 |
+| frontend-code-review | 审查前端代码 | 自动触发 |
+| explain-code | 解释代码 | 自动触发 |
+| find-skills | 查找技能 | 自动触发 |
+| fix | 修复代码问题 | 自动触发 |
+| simplify | 简化代码 | 自动触发 |
+| update-docs | 更新文档 | 自动触发 |
+| pr-creator | 创建 PR | 自动触发 |
+| fullstack-developer | 全栈开发 | 自动触发 |
+| frontend-design | 前端设计 | 自动触发 |
+| webapp-testing | Web 应用测试 | 自动触发 |
+| cache-components | Next.js 缓存组件指导 | 自动触发 |
+| codebase-visualizer | 代码库可视化 | 自动触发 |
+
+### 自定义技能
+
+| 技能 | 用途 | 来源 |
+|------|------|------|
+| ui-ux-pro-max | UI/UX 设计系统 | GuanDan2 项目 |
+
+---
+
+## 🤖 自定义 Agent
+
+| Agent | 用途 | 文件 |
+|-------|------|------|
+| debugger-expert | 调试专家 Agent | agents/debugger-expert.md |
+| 代码审查员 | 代码审查员 Agent | agents/代码审查员.md |
 
 ---
 

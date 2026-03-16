@@ -1,0 +1,76 @@
+{
+  "version": 2,
+  "plugins": {
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\d5c15b861cd2",
+        "version": "d5c15b861cd2",
+        "installedAt": "2026-01-26T12:35:16.544Z",
+        "lastUpdated": "2026-03-14T03:04:14.669Z",
+        "gitCommitSha": "e30768372b4150ca1bc0839d93283e8edc30d60d"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\context7\\d5c15b861cd2",
+        "version": "d5c15b861cd2",
+        "installedAt": "2026-02-02T17:27:32.940Z",
+        "lastUpdated": "2026-03-14T03:04:14.630Z",
+        "gitCommitSha": "27d2b86d72da27c64585150857cee8472ad47abb"
+      }
+    ],
+    "github@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\github\\d5c15b861cd2",
+        "version": "d5c15b861cd2",
+        "installedAt": "2026-02-02T17:37:59.406Z",
+        "lastUpdated": "2026-03-14T03:04:14.602Z",
+        "gitCommitSha": "27d2b86d72da27c64585150857cee8472ad47abb"
+      }
+    ],
+    "document-skills@anthropic-agent-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-agent-skills\\document-skills\\69c0b1a06741",
+        "version": "69c0b1a06741",
+        "installedAt": "2026-02-03T07:35:56.777Z",
+        "lastUpdated": "2026-02-03T07:35:56.777Z",
+        "gitCommitSha": "69c0b1a0674149f27b61b2635f935524b6add202"
+      }
+    ],
+    "pyright-lsp@claude-plugins-official": [
+      {
+        "scope": "project",
+        "projectPath": "C:\\Users\\Administrator\\.claude",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\pyright-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-03T10:37:34.765Z",
+        "lastUpdated": "2026-02-03T10:37:34.765Z",
+        "gitCommitSha": "27d2b86d72da27c64585150857cee8472ad47abb"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\5.0.2",
+        "version": "5.0.2",
+        "installedAt": "2026-02-05T08:57:34.552Z",
+        "lastUpdated": "2026-03-12T09:58:55.057Z",
+        "gitCommitSha": "06b92f36820f38175b2ed6ff3f8df45157d54731"
+      }
+    ],
+    "ralph-loop@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\ralph-loop\\d5c15b861cd2",
+        "version": "d5c15b861cd2",
+        "installedAt": "2026-03-09T03:18:03.062Z",
+        "lastUpdated": "2026-03-14T03:04:14.710Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ]
+  }
+}
