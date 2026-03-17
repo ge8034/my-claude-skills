@@ -50,3 +50,6 @@ history.jsonl
 # Test Results
 test-results/
 playwright-report/
+
+# MCP Server Runtime Data (不要推送这些)
+.claude/mcp-servers/sessions/
